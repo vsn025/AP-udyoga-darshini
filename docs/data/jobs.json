@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-05T13:38:37+05:30",
- "job_count": 32,
+ "updated": "2026-12-06T02:14:14+05:30",
+ "job_count": 31,
  "sources": [
   {
    "id": "dist-srikakulam",
@@ -311,21 +311,6 @@
  ],
  "jobs": [
   {
-   "id": "ap-hmfw|https://hmfw.ap.gov.in/docs/Public_Alert_regarding_Fake_Recruitment_Scam_Dt_03_08_2026.pdf|public alert - fake recruitment scam",
-   "title": "PUBLIC ALERT - FAKE RECRUITMENT SCAM",
-   "org": "AP Health, Medical & Family Welfare",
-   "level": "state",
-   "district": null,
-   "url": "https://hmfw.ap.gov.in/docs/Public_Alert_regarding_Fake_Recruitment_Scam_Dt_03_08_2026.pdf",
-   "source_id": "ap-hmfw",
-   "source_name": "AP Health, Medical & Family Welfare",
-   "published": null,
-   "deadline": null,
-   "first_seen": "2026-08-04T20:26:50+05:30",
-   "last_seen": "2026-10-21T03:15:13+05:30",
-   "tags": []
-  },
-  {
    "id": "ibps|https://ibpsreg.ibps.in/sbirscooct26|sbi recruitment of specialist cadre officers (manager (security) / deputy manager (security)) registration from 04-nov-2",
    "title": "SBI Recruitment of Specialist Cadre Officers (Manager (Security) / Deputy Manager (Security)) Registration From 04-Nov-2026",
    "org": "IBPS — Banking Personnel Selection",
@@ -337,7 +322,7 @@
    "published": null,
    "deadline": null,
    "first_seen": "2026-11-13T01:40:59+05:30",
-   "last_seen": "2026-12-05T13:38:37+05:30",
+   "last_seen": "2026-12-06T02:14:14+05:30",
    "tags": []
   },
   {
@@ -352,7 +337,7 @@
    "published": null,
    "deadline": null,
    "first_seen": "2026-11-13T01:40:59+05:30",
-   "last_seen": "2026-12-05T13:38:37+05:30",
+   "last_seen": "2026-12-06T02:14:14+05:30",
    "tags": []
   },
   {
@@ -367,7 +352,7 @@
    "published": null,
    "deadline": null,
    "first_seen": "2026-11-13T01:40:59+05:30",
-   "last_seen": "2026-12-05T13:38:37+05:30",
+   "last_seen": "2026-12-06T02:14:14+05:30",
    "tags": []
   },
   {
@@ -487,7 +472,7 @@
    "published": null,
    "deadline": null,
    "first_seen": "2026-11-14T01:24:09+05:30",
-   "last_seen": "2026-12-05T13:38:37+05:30",
+   "last_seen": "2026-12-06T02:14:14+05:30",
    "tags": []
   },
   {
@@ -697,7 +682,7 @@
    "published": null,
    "deadline": null,
    "first_seen": "2026-11-25T14:24:48+05:30",
-   "last_seen": "2026-12-05T13:38:37+05:30",
+   "last_seen": "2026-12-06T02:14:14+05:30",
    "tags": []
   },
   {
@@ -712,7 +697,7 @@
    "published": null,
    "deadline": null,
    "first_seen": "2026-11-28T02:59:34+05:30",
-   "last_seen": "2026-12-05T13:38:37+05:30",
+   "last_seen": "2026-12-06T02:14:14+05:30",
    "tags": []
   },
   {
@@ -727,7 +712,7 @@
    "published": null,
    "deadline": null,
    "first_seen": "2026-11-28T02:59:34+05:30",
-   "last_seen": "2026-12-05T13:38:37+05:30",
+   "last_seen": "2026-12-06T02:14:14+05:30",
    "tags": []
   },
   {
@@ -742,7 +727,7 @@
    "published": null,
    "deadline": null,
    "first_seen": "2026-11-28T02:59:34+05:30",
-   "last_seen": "2026-12-05T13:38:37+05:30",
+   "last_seen": "2026-12-06T02:14:14+05:30",
    "tags": []
   },
   {
@@ -757,7 +742,7 @@
    "published": "2026-12-02",
    "deadline": null,
    "first_seen": "2026-12-03T13:26:18+05:30",
-   "last_seen": "2026-12-05T13:38:37+05:30",
+   "last_seen": "2026-12-06T02:14:14+05:30",
    "tags": []
   },
   {
@@ -772,7 +757,7 @@
    "published": null,
    "deadline": null,
    "first_seen": "2026-12-03T13:26:18+05:30",
-   "last_seen": "2026-12-05T13:38:37+05:30",
+   "last_seen": "2026-12-06T02:14:14+05:30",
    "tags": []
   },
   {
@@ -787,7 +772,7 @@
    "published": null,
    "deadline": null,
    "first_seen": "2026-12-03T13:26:18+05:30",
-   "last_seen": "2026-12-05T13:38:37+05:30",
+   "last_seen": "2026-12-06T02:14:14+05:30",
    "tags": []
   }
  ]
