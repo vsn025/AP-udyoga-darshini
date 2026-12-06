@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T13:24:11+05:30",
+ "updated": "2026-12-07T02:15:38+05:30",
  "job_count": 31,
  "sources": [
   {
@@ -304,9 +304,9 @@
    "name": "IBPS — Banking Personnel Selection",
    "level": "central",
    "url": "https://www.ibps.in/",
-   "status": "error",
-   "count": 0,
-   "note": "unreachable"
+   "status": "ok",
+   "count": 10,
+   "note": ""
   }
  ],
  "jobs": [
@@ -322,7 +322,7 @@
    "published": null,
    "deadline": null,
    "first_seen": "2026-11-13T01:40:59+05:30",
-   "last_seen": "2026-12-06T02:14:14+05:30",
+   "last_seen": "2026-12-07T02:15:38+05:30",
    "tags": []
   },
   {
@@ -337,7 +337,7 @@
    "published": null,
    "deadline": null,
    "first_seen": "2026-11-13T01:40:59+05:30",
-   "last_seen": "2026-12-06T02:14:14+05:30",
+   "last_seen": "2026-12-07T02:15:38+05:30",
    "tags": []
   },
   {
@@ -352,7 +352,7 @@
    "published": null,
    "deadline": null,
    "first_seen": "2026-11-13T01:40:59+05:30",
-   "last_seen": "2026-12-06T02:14:14+05:30",
+   "last_seen": "2026-12-07T02:15:38+05:30",
    "tags": []
   },
   {
@@ -472,7 +472,7 @@
    "published": null,
    "deadline": null,
    "first_seen": "2026-11-14T01:24:09+05:30",
-   "last_seen": "2026-12-06T02:14:14+05:30",
+   "last_seen": "2026-12-07T02:15:38+05:30",
    "tags": []
   },
   {
@@ -682,7 +682,7 @@
    "published": null,
    "deadline": null,
    "first_seen": "2026-11-25T14:24:48+05:30",
-   "last_seen": "2026-12-06T02:14:14+05:30",
+   "last_seen": "2026-12-07T02:15:38+05:30",
    "tags": []
   },
   {
@@ -697,7 +697,7 @@
    "published": null,
    "deadline": null,
    "first_seen": "2026-11-28T02:59:34+05:30",
-   "last_seen": "2026-12-06T02:14:14+05:30",
+   "last_seen": "2026-12-07T02:15:38+05:30",
    "tags": []
   },
   {
@@ -712,7 +712,7 @@
    "published": null,
    "deadline": null,
    "first_seen": "2026-11-28T02:59:34+05:30",
-   "last_seen": "2026-12-06T02:14:14+05:30",
+   "last_seen": "2026-12-07T02:15:38+05:30",
    "tags": []
   },
   {
@@ -727,22 +727,7 @@
    "published": null,
    "deadline": null,
    "first_seen": "2026-11-28T02:59:34+05:30",
-   "last_seen": "2026-12-06T02:14:14+05:30",
-   "tags": []
-  },
-  {
-   "id": "ibps|https://ibpsreg.ibps.in/ibpsafeb26/dcm_nove26|link for selecting examination centre for direct recruitment of server administrator, assistant & programming assistant ",
-   "title": "Link for Selecting Examination Centre for Direct Recruitment of Server Administrator, Assistant & Programming Assistant on Regular Basis in IBPS",
-   "org": "IBPS — Banking Personnel Selection",
-   "level": "central",
-   "district": null,
-   "url": "https://ibpsreg.ibps.in/ibpsafeb26/dcm_nove26/",
-   "source_id": "ibps",
-   "source_name": "IBPS — Banking Personnel Selection",
-   "published": "2026-12-02",
-   "deadline": null,
-   "first_seen": "2026-12-03T13:26:18+05:30",
-   "last_seen": "2026-12-06T02:14:14+05:30",
+   "last_seen": "2026-12-07T02:15:38+05:30",
    "tags": []
   },
   {
@@ -757,7 +742,7 @@
    "published": null,
    "deadline": null,
    "first_seen": "2026-12-03T13:26:18+05:30",
-   "last_seen": "2026-12-06T02:14:14+05:30",
+   "last_seen": "2026-12-07T02:15:38+05:30",
    "tags": []
   },
   {
@@ -770,6 +755,21 @@
    "source_id": "ibps",
    "source_name": "IBPS — Banking Personnel Selection",
    "published": null,
+   "deadline": null,
+   "first_seen": "2026-12-03T13:26:18+05:30",
+   "last_seen": "2026-12-07T02:15:38+05:30",
+   "tags": []
+  },
+  {
+   "id": "ibps|https://ibpsreg.ibps.in/ibpsafeb26/dcm_nove26|link for selecting examination centre for direct recruitment of server administrator, assistant & programming assistant ",
+   "title": "Link for Selecting Examination Centre for Direct Recruitment of Server Administrator, Assistant & Programming Assistant on Regular Basis in IBPS",
+   "org": "IBPS — Banking Personnel Selection",
+   "level": "central",
+   "district": null,
+   "url": "https://ibpsreg.ibps.in/ibpsafeb26/dcm_nove26/",
+   "source_id": "ibps",
+   "source_name": "IBPS — Banking Personnel Selection",
+   "published": "2026-12-02",
    "deadline": null,
    "first_seen": "2026-12-03T13:26:18+05:30",
    "last_seen": "2026-12-06T02:14:14+05:30",
