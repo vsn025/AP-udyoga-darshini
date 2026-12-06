@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T02:14:14+05:30",
+ "updated": "2026-12-06T13:24:11+05:30",
  "job_count": 31,
  "sources": [
   {
@@ -304,9 +304,9 @@
    "name": "IBPS — Banking Personnel Selection",
    "level": "central",
    "url": "https://www.ibps.in/",
-   "status": "ok",
-   "count": 11,
-   "note": ""
+   "status": "error",
+   "count": 0,
+   "note": "unreachable"
   }
  ],
  "jobs": [
