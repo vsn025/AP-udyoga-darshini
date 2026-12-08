@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-08T07:52:55+05:30",
- "job_count": 33,
+ "updated": "2026-12-09T00:22:32+05:30",
+ "job_count": 37,
  "sources": [
   {
    "id": "dist-srikakulam",
@@ -305,7 +305,7 @@
    "level": "central",
    "url": "https://www.ibps.in/",
    "status": "ok",
-   "count": 2,
+   "count": 15,
    "note": ""
   }
  ],
@@ -322,7 +322,7 @@
    "published": null,
    "deadline": null,
    "first_seen": "2026-11-13T01:40:59+05:30",
-   "last_seen": "2026-12-07T14:10:30+05:30",
+   "last_seen": "2026-12-09T00:22:32+05:30",
    "tags": []
   },
   {
@@ -337,7 +337,7 @@
    "published": null,
    "deadline": null,
    "first_seen": "2026-11-13T01:40:59+05:30",
-   "last_seen": "2026-12-07T14:10:30+05:30",
+   "last_seen": "2026-12-09T00:22:32+05:30",
    "tags": []
   },
   {
@@ -352,7 +352,7 @@
    "published": null,
    "deadline": null,
    "first_seen": "2026-11-13T01:40:59+05:30",
-   "last_seen": "2026-12-07T14:10:30+05:30",
+   "last_seen": "2026-12-09T00:22:32+05:30",
    "tags": []
   },
   {
@@ -472,7 +472,7 @@
    "published": null,
    "deadline": null,
    "first_seen": "2026-11-14T01:24:09+05:30",
-   "last_seen": "2026-12-07T14:10:30+05:30",
+   "last_seen": "2026-12-09T00:22:32+05:30",
    "tags": []
   },
   {
@@ -682,7 +682,7 @@
    "published": null,
    "deadline": null,
    "first_seen": "2026-11-25T14:24:48+05:30",
-   "last_seen": "2026-12-07T14:10:30+05:30",
+   "last_seen": "2026-12-09T00:22:32+05:30",
    "tags": []
   },
   {
@@ -697,7 +697,7 @@
    "published": null,
    "deadline": null,
    "first_seen": "2026-11-28T02:59:34+05:30",
-   "last_seen": "2026-12-07T14:10:30+05:30",
+   "last_seen": "2026-12-09T00:22:32+05:30",
    "tags": []
   },
   {
@@ -712,7 +712,7 @@
    "published": null,
    "deadline": null,
    "first_seen": "2026-11-28T02:59:34+05:30",
-   "last_seen": "2026-12-07T14:10:30+05:30",
+   "last_seen": "2026-12-09T00:22:32+05:30",
    "tags": []
   },
   {
@@ -727,7 +727,22 @@
    "published": null,
    "deadline": null,
    "first_seen": "2026-11-28T02:59:34+05:30",
-   "last_seen": "2026-12-07T14:10:30+05:30",
+   "last_seen": "2026-12-09T00:22:32+05:30",
+   "tags": []
+  },
+  {
+   "id": "ibps|https://ibpsreg.ibps.in/ibpsafeb26/dcm_nove26|link for selecting examination centre for direct recruitment of server administrator, assistant & programming assistant ",
+   "title": "Link for Selecting Examination Centre for Direct Recruitment of Server Administrator, Assistant & Programming Assistant on Regular Basis in IBPS",
+   "org": "IBPS — Banking Personnel Selection",
+   "level": "central",
+   "district": null,
+   "url": "https://ibpsreg.ibps.in/ibpsafeb26/dcm_nove26/",
+   "source_id": "ibps",
+   "source_name": "IBPS — Banking Personnel Selection",
+   "published": "2026-12-08",
+   "deadline": null,
+   "first_seen": "2026-12-03T13:26:18+05:30",
+   "last_seen": "2026-12-09T00:22:32+05:30",
    "tags": []
   },
   {
@@ -742,7 +757,7 @@
    "published": null,
    "deadline": null,
    "first_seen": "2026-12-03T13:26:18+05:30",
-   "last_seen": "2026-12-07T14:10:30+05:30",
+   "last_seen": "2026-12-09T00:22:32+05:30",
    "tags": []
   },
   {
@@ -757,22 +772,7 @@
    "published": null,
    "deadline": null,
    "first_seen": "2026-12-03T13:26:18+05:30",
-   "last_seen": "2026-12-07T14:10:30+05:30",
-   "tags": []
-  },
-  {
-   "id": "ibps|https://ibpsreg.ibps.in/ibpsafeb26/dcm_nove26|link for selecting examination centre for direct recruitment of server administrator, assistant & programming assistant ",
-   "title": "Link for Selecting Examination Centre for Direct Recruitment of Server Administrator, Assistant & Programming Assistant on Regular Basis in IBPS",
-   "org": "IBPS — Banking Personnel Selection",
-   "level": "central",
-   "district": null,
-   "url": "https://ibpsreg.ibps.in/ibpsafeb26/dcm_nove26/",
-   "source_id": "ibps",
-   "source_name": "IBPS — Banking Personnel Selection",
-   "published": "2026-12-02",
-   "deadline": null,
-   "first_seen": "2026-12-03T13:26:18+05:30",
-   "last_seen": "2026-12-06T02:14:14+05:30",
+   "last_seen": "2026-12-09T00:22:32+05:30",
    "tags": []
   },
   {
@@ -803,6 +803,66 @@
    "deadline": null,
    "first_seen": "2026-12-08T07:52:55+05:30",
    "last_seen": "2026-12-08T07:52:55+05:30",
+   "tags": []
+  },
+  {
+   "id": "ibps|https://ibpsreg.ibps.in/rcfvpjul26|rcf recruitment of various posts registration from 05-dec-2026",
+   "title": "RCF Recruitment of Various Posts Registration From 05-Dec-2026",
+   "org": "IBPS — Banking Personnel Selection",
+   "level": "central",
+   "district": null,
+   "url": "https://ibpsreg.ibps.in/rcfvpjul26/",
+   "source_id": "ibps",
+   "source_name": "IBPS — Banking Personnel Selection",
+   "published": null,
+   "deadline": null,
+   "first_seen": "2026-12-09T00:22:32+05:30",
+   "last_seen": "2026-12-09T00:22:32+05:30",
+   "tags": []
+  },
+  {
+   "id": "ibps|https://ibpsreg.ibps.in/ippbcsenov26|ippb recruitment of cyber security experts registration from 05-dec-2026",
+   "title": "IPPB Recruitment of Cyber Security Experts Registration From 05-Dec-2026",
+   "org": "IBPS — Banking Personnel Selection",
+   "level": "central",
+   "district": null,
+   "url": "https://ibpsreg.ibps.in/ippbcsenov26/",
+   "source_id": "ibps",
+   "source_name": "IBPS — Banking Personnel Selection",
+   "published": null,
+   "deadline": null,
+   "first_seen": "2026-12-09T00:22:32+05:30",
+   "last_seen": "2026-12-09T00:22:32+05:30",
+   "tags": []
+  },
+  {
+   "id": "ibps|https://ibpsreg.ibps.in/dpaaaesep26|dpa recruitment of aee and atm registration from 05-dec-2026",
+   "title": "DPA Recruitment of AEE and ATM Registration From 05-Dec-2026",
+   "org": "IBPS — Banking Personnel Selection",
+   "level": "central",
+   "district": null,
+   "url": "https://ibpsreg.ibps.in/dpaaaesep26/",
+   "source_id": "ibps",
+   "source_name": "IBPS — Banking Personnel Selection",
+   "published": null,
+   "deadline": null,
+   "first_seen": "2026-12-09T00:22:32+05:30",
+   "last_seen": "2026-12-09T00:22:32+05:30",
+   "tags": []
+  },
+  {
+   "id": "ibps|https://ibpsreg.ibps.in/rbiocsgaug26|rbi recruitment for the post of officers registration from 04-dec-2026",
+   "title": "RBI Recruitment for the Post of Officers Registration From 04-Dec-2026",
+   "org": "IBPS — Banking Personnel Selection",
+   "level": "central",
+   "district": null,
+   "url": "https://ibpsreg.ibps.in/rbiocsgaug26/",
+   "source_id": "ibps",
+   "source_name": "IBPS — Banking Personnel Selection",
+   "published": null,
+   "deadline": null,
+   "first_seen": "2026-12-09T00:22:32+05:30",
+   "last_seen": "2026-12-09T00:22:32+05:30",
    "tags": []
   }
  ]
