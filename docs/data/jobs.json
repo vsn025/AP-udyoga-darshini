@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-07T14:10:30+05:30",
- "job_count": 31,
+ "updated": "2026-12-08T07:52:55+05:30",
+ "job_count": 33,
  "sources": [
   {
    "id": "dist-srikakulam",
@@ -305,7 +305,7 @@
    "level": "central",
    "url": "https://www.ibps.in/",
    "status": "ok",
-   "count": 10,
+   "count": 2,
    "note": ""
   }
  ],
@@ -773,6 +773,36 @@
    "deadline": null,
    "first_seen": "2026-12-03T13:26:18+05:30",
    "last_seen": "2026-12-06T02:14:14+05:30",
+   "tags": []
+  },
+  {
+   "id": "ibps|https://www.ibps.in/recruitment|recruitment exams",
+   "title": "RECRUITMENT EXAMS",
+   "org": "IBPS — Banking Personnel Selection",
+   "level": "central",
+   "district": null,
+   "url": "https://www.ibps.in/recruitment/",
+   "source_id": "ibps",
+   "source_name": "IBPS — Banking Personnel Selection",
+   "published": null,
+   "deadline": null,
+   "first_seen": "2026-12-08T07:52:55+05:30",
+   "last_seen": "2026-12-08T07:52:55+05:30",
+   "tags": []
+  },
+  {
+   "id": "ibps|https://www.ibps.in/services|personnel selection services for recruitment, promotion and placement",
+   "title": "Personnel Selection Services for Recruitment, Promotion and Placement",
+   "org": "IBPS — Banking Personnel Selection",
+   "level": "central",
+   "district": null,
+   "url": "https://www.ibps.in/services/",
+   "source_id": "ibps",
+   "source_name": "IBPS — Banking Personnel Selection",
+   "published": null,
+   "deadline": null,
+   "first_seen": "2026-12-08T07:52:55+05:30",
+   "last_seen": "2026-12-08T07:52:55+05:30",
    "tags": []
   }
  ]
