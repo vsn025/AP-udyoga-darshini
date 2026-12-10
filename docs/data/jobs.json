@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T17:15:29+05:30",
+ "updated": "2026-12-10T08:54:29+05:30",
  "job_count": 37,
  "sources": [
   {
@@ -305,7 +305,7 @@
    "level": "central",
    "url": "https://www.ibps.in/",
    "status": "ok",
-   "count": 15,
+   "count": 14,
    "note": ""
   }
  ],
@@ -322,7 +322,7 @@
    "published": null,
    "deadline": null,
    "first_seen": "2026-11-13T01:40:59+05:30",
-   "last_seen": "2026-12-09T17:15:29+05:30",
+   "last_seen": "2026-12-10T08:54:29+05:30",
    "tags": []
   },
   {
@@ -337,7 +337,7 @@
    "published": null,
    "deadline": null,
    "first_seen": "2026-11-13T01:40:59+05:30",
-   "last_seen": "2026-12-09T17:15:29+05:30",
+   "last_seen": "2026-12-10T08:54:29+05:30",
    "tags": []
   },
   {
@@ -352,7 +352,7 @@
    "published": null,
    "deadline": null,
    "first_seen": "2026-11-13T01:40:59+05:30",
-   "last_seen": "2026-12-09T17:15:29+05:30",
+   "last_seen": "2026-12-10T08:54:29+05:30",
    "tags": []
   },
   {
@@ -472,7 +472,7 @@
    "published": null,
    "deadline": null,
    "first_seen": "2026-11-14T01:24:09+05:30",
-   "last_seen": "2026-12-09T17:15:29+05:30",
+   "last_seen": "2026-12-10T08:54:29+05:30",
    "tags": []
   },
   {
@@ -682,7 +682,7 @@
    "published": null,
    "deadline": null,
    "first_seen": "2026-11-25T14:24:48+05:30",
-   "last_seen": "2026-12-09T17:15:29+05:30",
+   "last_seen": "2026-12-10T08:54:29+05:30",
    "tags": []
   },
   {
@@ -697,7 +697,7 @@
    "published": null,
    "deadline": null,
    "first_seen": "2026-11-28T02:59:34+05:30",
-   "last_seen": "2026-12-09T17:15:29+05:30",
+   "last_seen": "2026-12-10T08:54:29+05:30",
    "tags": []
   },
   {
@@ -712,7 +712,7 @@
    "published": null,
    "deadline": null,
    "first_seen": "2026-11-28T02:59:34+05:30",
-   "last_seen": "2026-12-09T17:15:29+05:30",
+   "last_seen": "2026-12-10T08:54:29+05:30",
    "tags": []
   },
   {
@@ -727,22 +727,7 @@
    "published": null,
    "deadline": null,
    "first_seen": "2026-11-28T02:59:34+05:30",
-   "last_seen": "2026-12-09T17:15:29+05:30",
-   "tags": []
-  },
-  {
-   "id": "ibps|https://ibpsreg.ibps.in/ibpsafeb26/dcm_nove26|link for selecting examination centre for direct recruitment of server administrator, assistant & programming assistant ",
-   "title": "Link for Selecting Examination Centre for Direct Recruitment of Server Administrator, Assistant & Programming Assistant on Regular Basis in IBPS",
-   "org": "IBPS — Banking Personnel Selection",
-   "level": "central",
-   "district": null,
-   "url": "https://ibpsreg.ibps.in/ibpsafeb26/dcm_nove26/",
-   "source_id": "ibps",
-   "source_name": "IBPS — Banking Personnel Selection",
-   "published": "2026-12-08",
-   "deadline": null,
-   "first_seen": "2026-12-03T13:26:18+05:30",
-   "last_seen": "2026-12-09T17:15:29+05:30",
+   "last_seen": "2026-12-10T08:54:29+05:30",
    "tags": []
   },
   {
@@ -757,7 +742,7 @@
    "published": null,
    "deadline": null,
    "first_seen": "2026-12-03T13:26:18+05:30",
-   "last_seen": "2026-12-09T17:15:29+05:30",
+   "last_seen": "2026-12-10T08:54:29+05:30",
    "tags": []
   },
   {
@@ -770,6 +755,21 @@
    "source_id": "ibps",
    "source_name": "IBPS — Banking Personnel Selection",
    "published": null,
+   "deadline": null,
+   "first_seen": "2026-12-03T13:26:18+05:30",
+   "last_seen": "2026-12-10T08:54:29+05:30",
+   "tags": []
+  },
+  {
+   "id": "ibps|https://ibpsreg.ibps.in/ibpsafeb26/dcm_nove26|link for selecting examination centre for direct recruitment of server administrator, assistant & programming assistant ",
+   "title": "Link for Selecting Examination Centre for Direct Recruitment of Server Administrator, Assistant & Programming Assistant on Regular Basis in IBPS",
+   "org": "IBPS — Banking Personnel Selection",
+   "level": "central",
+   "district": null,
+   "url": "https://ibpsreg.ibps.in/ibpsafeb26/dcm_nove26/",
+   "source_id": "ibps",
+   "source_name": "IBPS — Banking Personnel Selection",
+   "published": "2026-12-08",
    "deadline": null,
    "first_seen": "2026-12-03T13:26:18+05:30",
    "last_seen": "2026-12-09T17:15:29+05:30",
@@ -817,7 +817,7 @@
    "published": null,
    "deadline": null,
    "first_seen": "2026-12-09T00:22:32+05:30",
-   "last_seen": "2026-12-09T17:15:29+05:30",
+   "last_seen": "2026-12-10T08:54:29+05:30",
    "tags": []
   },
   {
@@ -832,7 +832,7 @@
    "published": null,
    "deadline": null,
    "first_seen": "2026-12-09T00:22:32+05:30",
-   "last_seen": "2026-12-09T17:15:29+05:30",
+   "last_seen": "2026-12-10T08:54:29+05:30",
    "tags": []
   },
   {
@@ -847,7 +847,7 @@
    "published": null,
    "deadline": null,
    "first_seen": "2026-12-09T00:22:32+05:30",
-   "last_seen": "2026-12-09T17:15:29+05:30",
+   "last_seen": "2026-12-10T08:54:29+05:30",
    "tags": []
   },
   {
@@ -862,7 +862,7 @@
    "published": null,
    "deadline": null,
    "first_seen": "2026-12-09T00:22:32+05:30",
-   "last_seen": "2026-12-09T17:15:29+05:30",
+   "last_seen": "2026-12-10T08:54:29+05:30",
    "tags": []
   }
  ]
