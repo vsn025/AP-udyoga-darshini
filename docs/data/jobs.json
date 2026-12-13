@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T10:14:17+05:30",
+ "updated": "2026-12-14T03:29:43+05:30",
  "job_count": 37,
  "sources": [
   {
@@ -304,27 +304,12 @@
    "name": "IBPS — Banking Personnel Selection",
    "level": "central",
    "url": "https://www.ibps.in/",
-   "status": "error",
-   "count": 0,
-   "note": "unreachable"
+   "status": "ok",
+   "count": 9,
+   "note": ""
   }
  ],
  "jobs": [
-  {
-   "id": "ibps|https://ibpsreg.ibps.in/sbirscooct26|sbi recruitment of specialist cadre officers (manager (security) / deputy manager (security)) registration from 04-nov-2",
-   "title": "SBI Recruitment of Specialist Cadre Officers (Manager (Security) / Deputy Manager (Security)) Registration From 04-Nov-2026",
-   "org": "IBPS — Banking Personnel Selection",
-   "level": "central",
-   "district": null,
-   "url": "https://ibpsreg.ibps.in/sbirscooct26/",
-   "source_id": "ibps",
-   "source_name": "IBPS — Banking Personnel Selection",
-   "published": null,
-   "deadline": null,
-   "first_seen": "2026-11-13T01:40:59+05:30",
-   "last_seen": "2026-12-11T20:58:20+05:30",
-   "tags": []
-  },
   {
    "id": "ibps|https://www.ibps.in/index.php/recruitment|recruitment exams",
    "title": "RECRUITMENT EXAMS",
@@ -337,7 +322,7 @@
    "published": null,
    "deadline": null,
    "first_seen": "2026-11-13T01:40:59+05:30",
-   "last_seen": "2026-12-11T20:58:20+05:30",
+   "last_seen": "2026-12-14T03:29:43+05:30",
    "tags": []
   },
   {
@@ -347,6 +332,21 @@
    "level": "central",
    "district": null,
    "url": "https://www.ibps.in/index.php/services",
+   "source_id": "ibps",
+   "source_name": "IBPS — Banking Personnel Selection",
+   "published": null,
+   "deadline": null,
+   "first_seen": "2026-11-13T01:40:59+05:30",
+   "last_seen": "2026-12-14T03:29:43+05:30",
+   "tags": []
+  },
+  {
+   "id": "ibps|https://ibpsreg.ibps.in/sbirscooct26|sbi recruitment of specialist cadre officers (manager (security) / deputy manager (security)) registration from 04-nov-2",
+   "title": "SBI Recruitment of Specialist Cadre Officers (Manager (Security) / Deputy Manager (Security)) Registration From 04-Nov-2026",
+   "org": "IBPS — Banking Personnel Selection",
+   "level": "central",
+   "district": null,
+   "url": "https://ibpsreg.ibps.in/sbirscooct26/",
    "source_id": "ibps",
    "source_name": "IBPS — Banking Personnel Selection",
    "published": null,
@@ -686,27 +686,27 @@
    "tags": []
   },
   {
-   "id": "ibps|https://ibpsreg.ibps.in/iebmtmnov26|ieb direct recruitment drive for management trainees and managers registration from 27-nov-2026",
-   "title": "IEB Direct Recruitment Drive for Management Trainees and Managers Registration From 27-Nov-2026",
-   "org": "IBPS — Banking Personnel Selection",
-   "level": "central",
-   "district": null,
-   "url": "https://ibpsreg.ibps.in/iebmtmnov26/",
-   "source_id": "ibps",
-   "source_name": "IBPS — Banking Personnel Selection",
-   "published": null,
-   "deadline": null,
-   "first_seen": "2026-11-28T02:59:34+05:30",
-   "last_seen": "2026-12-11T20:58:20+05:30",
-   "tags": []
-  },
-  {
    "id": "ibps|https://ibpsreg.ibps.in/bmcsioct26|bmc promotion for the post of senior inspector (licence) qualified registration from 26-nov-2026",
    "title": "BMC Promotion for the post of Senior Inspector (Licence) Qualified Registration From 26-Nov-2026",
    "org": "IBPS — Banking Personnel Selection",
    "level": "central",
    "district": null,
    "url": "https://ibpsreg.ibps.in/bmcsioct26/",
+   "source_id": "ibps",
+   "source_name": "IBPS — Banking Personnel Selection",
+   "published": null,
+   "deadline": null,
+   "first_seen": "2026-11-28T02:59:34+05:30",
+   "last_seen": "2026-12-14T03:29:43+05:30",
+   "tags": []
+  },
+  {
+   "id": "ibps|https://ibpsreg.ibps.in/iebmtmnov26|ieb direct recruitment drive for management trainees and managers registration from 27-nov-2026",
+   "title": "IEB Direct Recruitment Drive for Management Trainees and Managers Registration From 27-Nov-2026",
+   "org": "IBPS — Banking Personnel Selection",
+   "level": "central",
+   "district": null,
+   "url": "https://ibpsreg.ibps.in/iebmtmnov26/",
    "source_id": "ibps",
    "source_name": "IBPS — Banking Personnel Selection",
    "published": null,
@@ -742,7 +742,7 @@
    "published": null,
    "deadline": null,
    "first_seen": "2026-12-03T13:26:18+05:30",
-   "last_seen": "2026-12-11T20:58:20+05:30",
+   "last_seen": "2026-12-14T03:29:43+05:30",
    "tags": []
   },
   {
@@ -757,7 +757,7 @@
    "published": null,
    "deadline": null,
    "first_seen": "2026-12-03T13:26:18+05:30",
-   "last_seen": "2026-12-11T20:58:20+05:30",
+   "last_seen": "2026-12-14T03:29:43+05:30",
    "tags": []
   },
   {
@@ -817,7 +817,7 @@
    "published": null,
    "deadline": null,
    "first_seen": "2026-12-09T00:22:32+05:30",
-   "last_seen": "2026-12-11T20:58:20+05:30",
+   "last_seen": "2026-12-14T03:29:43+05:30",
    "tags": []
   },
   {
@@ -832,7 +832,7 @@
    "published": null,
    "deadline": null,
    "first_seen": "2026-12-09T00:22:32+05:30",
-   "last_seen": "2026-12-11T20:58:20+05:30",
+   "last_seen": "2026-12-14T03:29:43+05:30",
    "tags": []
   },
   {
@@ -847,7 +847,7 @@
    "published": null,
    "deadline": null,
    "first_seen": "2026-12-09T00:22:32+05:30",
-   "last_seen": "2026-12-11T20:58:20+05:30",
+   "last_seen": "2026-12-14T03:29:43+05:30",
    "tags": []
   },
   {
@@ -862,7 +862,7 @@
    "published": null,
    "deadline": null,
    "first_seen": "2026-12-09T00:22:32+05:30",
-   "last_seen": "2026-12-11T20:58:20+05:30",
+   "last_seen": "2026-12-14T03:29:43+05:30",
    "tags": []
   }
  ]
