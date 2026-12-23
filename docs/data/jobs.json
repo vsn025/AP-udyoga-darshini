@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-23T11:49:59+05:30",
- "job_count": 46,
+ "updated": "2026-12-23T19:37:25+05:30",
+ "job_count": 47,
  "sources": [
   {
    "id": "dist-srikakulam",
@@ -305,7 +305,7 @@
    "level": "central",
    "url": "https://www.ibps.in/",
    "status": "ok",
-   "count": 14,
+   "count": 15,
    "note": ""
   }
  ],
@@ -322,7 +322,7 @@
    "published": null,
    "deadline": null,
    "first_seen": "2026-11-13T01:40:59+05:30",
-   "last_seen": "2026-12-23T11:49:59+05:30",
+   "last_seen": "2026-12-23T19:37:25+05:30",
    "tags": []
   },
   {
@@ -337,7 +337,7 @@
    "published": null,
    "deadline": null,
    "first_seen": "2026-11-13T01:40:59+05:30",
-   "last_seen": "2026-12-23T11:49:59+05:30",
+   "last_seen": "2026-12-23T19:37:25+05:30",
    "tags": []
   },
   {
@@ -742,7 +742,7 @@
    "published": null,
    "deadline": null,
    "first_seen": "2026-12-03T13:26:18+05:30",
-   "last_seen": "2026-12-23T11:49:59+05:30",
+   "last_seen": "2026-12-23T19:37:25+05:30",
    "tags": []
   },
   {
@@ -817,7 +817,7 @@
    "published": null,
    "deadline": null,
    "first_seen": "2026-12-09T00:22:32+05:30",
-   "last_seen": "2026-12-23T11:49:59+05:30",
+   "last_seen": "2026-12-23T19:37:25+05:30",
    "tags": []
   },
   {
@@ -832,7 +832,7 @@
    "published": null,
    "deadline": null,
    "first_seen": "2026-12-09T00:22:32+05:30",
-   "last_seen": "2026-12-23T11:49:59+05:30",
+   "last_seen": "2026-12-23T19:37:25+05:30",
    "tags": []
   },
   {
@@ -847,7 +847,7 @@
    "published": null,
    "deadline": null,
    "first_seen": "2026-12-09T00:22:32+05:30",
-   "last_seen": "2026-12-23T11:49:59+05:30",
+   "last_seen": "2026-12-23T19:37:25+05:30",
    "tags": []
   },
   {
@@ -892,7 +892,7 @@
    "published": null,
    "deadline": null,
    "first_seen": "2026-12-17T19:04:04+05:30",
-   "last_seen": "2026-12-23T11:49:59+05:30",
+   "last_seen": "2026-12-23T19:37:25+05:30",
    "tags": []
   },
   {
@@ -907,7 +907,7 @@
    "published": null,
    "deadline": null,
    "first_seen": "2026-12-17T19:04:04+05:30",
-   "last_seen": "2026-12-23T11:49:59+05:30",
+   "last_seen": "2026-12-23T19:37:25+05:30",
    "tags": []
   },
   {
@@ -922,7 +922,7 @@
    "published": "2026-12-21",
    "deadline": null,
    "first_seen": "2026-12-21T21:23:13+05:30",
-   "last_seen": "2026-12-23T11:49:59+05:30",
+   "last_seen": "2026-12-23T19:37:25+05:30",
    "tags": []
   },
   {
@@ -937,7 +937,7 @@
    "published": null,
    "deadline": null,
    "first_seen": "2026-12-23T11:49:59+05:30",
-   "last_seen": "2026-12-23T11:49:59+05:30",
+   "last_seen": "2026-12-23T19:37:25+05:30",
    "tags": []
   },
   {
@@ -952,7 +952,7 @@
    "published": null,
    "deadline": null,
    "first_seen": "2026-12-23T11:49:59+05:30",
-   "last_seen": "2026-12-23T11:49:59+05:30",
+   "last_seen": "2026-12-23T19:37:25+05:30",
    "tags": []
   },
   {
@@ -967,7 +967,7 @@
    "published": null,
    "deadline": null,
    "first_seen": "2026-12-23T11:49:59+05:30",
-   "last_seen": "2026-12-23T11:49:59+05:30",
+   "last_seen": "2026-12-23T19:37:25+05:30",
    "tags": []
   },
   {
@@ -982,7 +982,7 @@
    "published": null,
    "deadline": null,
    "first_seen": "2026-12-23T11:49:59+05:30",
-   "last_seen": "2026-12-23T11:49:59+05:30",
+   "last_seen": "2026-12-23T19:37:25+05:30",
    "tags": []
   },
   {
@@ -997,7 +997,22 @@
    "published": null,
    "deadline": null,
    "first_seen": "2026-12-23T11:49:59+05:30",
-   "last_seen": "2026-12-23T11:49:59+05:30",
+   "last_seen": "2026-12-23T19:37:25+05:30",
+   "tags": []
+  },
+  {
+   "id": "ibps|https://www.ibps.in/wp-content/uploads/Annexure_Corrigendum_23.12.2026.pdf|updated vacancies as on 23.12.2026 for common recruitment process for crp-csa-xvi",
+   "title": "Updated Vacancies as on 23.12.2026 for Common Recruitment Process for CRP-CSA-XVI",
+   "org": "IBPS — Banking Personnel Selection",
+   "level": "central",
+   "district": null,
+   "url": "https://www.ibps.in/wp-content/uploads/Annexure_Corrigendum_23.12.2026.pdf",
+   "source_id": "ibps",
+   "source_name": "IBPS — Banking Personnel Selection",
+   "published": "2026-12-23",
+   "deadline": null,
+   "first_seen": "2026-12-23T19:37:25+05:30",
+   "last_seen": "2026-12-23T19:37:25+05:30",
    "tags": []
   }
  ]
