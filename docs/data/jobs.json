@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T19:37:25+05:30",
+ "updated": "2026-12-24T04:49:59+05:30",
  "job_count": 47,
  "sources": [
   {
@@ -322,7 +322,7 @@
    "published": null,
    "deadline": null,
    "first_seen": "2026-11-13T01:40:59+05:30",
-   "last_seen": "2026-12-23T19:37:25+05:30",
+   "last_seen": "2026-12-24T04:49:59+05:30",
    "tags": []
   },
   {
@@ -337,7 +337,7 @@
    "published": null,
    "deadline": null,
    "first_seen": "2026-11-13T01:40:59+05:30",
-   "last_seen": "2026-12-23T19:37:25+05:30",
+   "last_seen": "2026-12-24T04:49:59+05:30",
    "tags": []
   },
   {
@@ -742,7 +742,7 @@
    "published": null,
    "deadline": null,
    "first_seen": "2026-12-03T13:26:18+05:30",
-   "last_seen": "2026-12-23T19:37:25+05:30",
+   "last_seen": "2026-12-24T04:49:59+05:30",
    "tags": []
   },
   {
@@ -817,7 +817,7 @@
    "published": null,
    "deadline": null,
    "first_seen": "2026-12-09T00:22:32+05:30",
-   "last_seen": "2026-12-23T19:37:25+05:30",
+   "last_seen": "2026-12-24T04:49:59+05:30",
    "tags": []
   },
   {
@@ -832,7 +832,7 @@
    "published": null,
    "deadline": null,
    "first_seen": "2026-12-09T00:22:32+05:30",
-   "last_seen": "2026-12-23T19:37:25+05:30",
+   "last_seen": "2026-12-24T04:49:59+05:30",
    "tags": []
   },
   {
@@ -847,7 +847,7 @@
    "published": null,
    "deadline": null,
    "first_seen": "2026-12-09T00:22:32+05:30",
-   "last_seen": "2026-12-23T19:37:25+05:30",
+   "last_seen": "2026-12-24T04:49:59+05:30",
    "tags": []
   },
   {
@@ -892,7 +892,7 @@
    "published": null,
    "deadline": null,
    "first_seen": "2026-12-17T19:04:04+05:30",
-   "last_seen": "2026-12-23T19:37:25+05:30",
+   "last_seen": "2026-12-24T04:49:59+05:30",
    "tags": []
   },
   {
@@ -907,7 +907,7 @@
    "published": null,
    "deadline": null,
    "first_seen": "2026-12-17T19:04:04+05:30",
-   "last_seen": "2026-12-23T19:37:25+05:30",
+   "last_seen": "2026-12-24T04:49:59+05:30",
    "tags": []
   },
   {
@@ -922,7 +922,7 @@
    "published": "2026-12-21",
    "deadline": null,
    "first_seen": "2026-12-21T21:23:13+05:30",
-   "last_seen": "2026-12-23T19:37:25+05:30",
+   "last_seen": "2026-12-24T04:49:59+05:30",
    "tags": []
   },
   {
@@ -937,7 +937,7 @@
    "published": null,
    "deadline": null,
    "first_seen": "2026-12-23T11:49:59+05:30",
-   "last_seen": "2026-12-23T19:37:25+05:30",
+   "last_seen": "2026-12-24T04:49:59+05:30",
    "tags": []
   },
   {
@@ -952,7 +952,7 @@
    "published": null,
    "deadline": null,
    "first_seen": "2026-12-23T11:49:59+05:30",
-   "last_seen": "2026-12-23T19:37:25+05:30",
+   "last_seen": "2026-12-24T04:49:59+05:30",
    "tags": []
   },
   {
@@ -967,7 +967,7 @@
    "published": null,
    "deadline": null,
    "first_seen": "2026-12-23T11:49:59+05:30",
-   "last_seen": "2026-12-23T19:37:25+05:30",
+   "last_seen": "2026-12-24T04:49:59+05:30",
    "tags": []
   },
   {
@@ -982,7 +982,7 @@
    "published": null,
    "deadline": null,
    "first_seen": "2026-12-23T11:49:59+05:30",
-   "last_seen": "2026-12-23T19:37:25+05:30",
+   "last_seen": "2026-12-24T04:49:59+05:30",
    "tags": []
   },
   {
@@ -997,7 +997,7 @@
    "published": null,
    "deadline": null,
    "first_seen": "2026-12-23T11:49:59+05:30",
-   "last_seen": "2026-12-23T19:37:25+05:30",
+   "last_seen": "2026-12-24T04:49:59+05:30",
    "tags": []
   },
   {
@@ -1012,7 +1012,7 @@
    "published": "2026-12-23",
    "deadline": null,
    "first_seen": "2026-12-23T19:37:25+05:30",
-   "last_seen": "2026-12-23T19:37:25+05:30",
+   "last_seen": "2026-12-24T04:49:59+05:30",
    "tags": []
   }
  ]
