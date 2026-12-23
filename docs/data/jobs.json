@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-23T04:53:35+05:30",
- "job_count": 41,
+ "updated": "2026-12-23T11:49:59+05:30",
+ "job_count": 46,
  "sources": [
   {
    "id": "dist-srikakulam",
@@ -305,7 +305,7 @@
    "level": "central",
    "url": "https://www.ibps.in/",
    "status": "ok",
-   "count": 8,
+   "count": 14,
    "note": ""
   }
  ],
@@ -322,7 +322,7 @@
    "published": null,
    "deadline": null,
    "first_seen": "2026-11-13T01:40:59+05:30",
-   "last_seen": "2026-12-23T04:53:35+05:30",
+   "last_seen": "2026-12-23T11:49:59+05:30",
    "tags": []
   },
   {
@@ -337,7 +337,7 @@
    "published": null,
    "deadline": null,
    "first_seen": "2026-11-13T01:40:59+05:30",
-   "last_seen": "2026-12-23T04:53:35+05:30",
+   "last_seen": "2026-12-23T11:49:59+05:30",
    "tags": []
   },
   {
@@ -742,7 +742,7 @@
    "published": null,
    "deadline": null,
    "first_seen": "2026-12-03T13:26:18+05:30",
-   "last_seen": "2026-12-20T18:12:16+05:30",
+   "last_seen": "2026-12-23T11:49:59+05:30",
    "tags": []
   },
   {
@@ -817,7 +817,7 @@
    "published": null,
    "deadline": null,
    "first_seen": "2026-12-09T00:22:32+05:30",
-   "last_seen": "2026-12-23T04:53:35+05:30",
+   "last_seen": "2026-12-23T11:49:59+05:30",
    "tags": []
   },
   {
@@ -832,7 +832,7 @@
    "published": null,
    "deadline": null,
    "first_seen": "2026-12-09T00:22:32+05:30",
-   "last_seen": "2026-12-23T04:53:35+05:30",
+   "last_seen": "2026-12-23T11:49:59+05:30",
    "tags": []
   },
   {
@@ -847,7 +847,7 @@
    "published": null,
    "deadline": null,
    "first_seen": "2026-12-09T00:22:32+05:30",
-   "last_seen": "2026-12-23T04:53:35+05:30",
+   "last_seen": "2026-12-23T11:49:59+05:30",
    "tags": []
   },
   {
@@ -892,7 +892,7 @@
    "published": null,
    "deadline": null,
    "first_seen": "2026-12-17T19:04:04+05:30",
-   "last_seen": "2026-12-23T04:53:35+05:30",
+   "last_seen": "2026-12-23T11:49:59+05:30",
    "tags": []
   },
   {
@@ -907,7 +907,7 @@
    "published": null,
    "deadline": null,
    "first_seen": "2026-12-17T19:04:04+05:30",
-   "last_seen": "2026-12-23T04:53:35+05:30",
+   "last_seen": "2026-12-23T11:49:59+05:30",
    "tags": []
   },
   {
@@ -922,7 +922,82 @@
    "published": "2026-12-21",
    "deadline": null,
    "first_seen": "2026-12-21T21:23:13+05:30",
-   "last_seen": "2026-12-23T04:53:35+05:30",
+   "last_seen": "2026-12-23T11:49:59+05:30",
+   "tags": []
+  },
+  {
+   "id": "ibps|https://ibpsreg.ibps.in/rcflocedec26|rcf recruitment of operator (chemical) trainee registration from 23-dec-26",
+   "title": "RCF Recruitment of Operator (Chemical) Trainee Registration From 23-Dec-26",
+   "org": "IBPS — Banking Personnel Selection",
+   "level": "central",
+   "district": null,
+   "url": "https://ibpsreg.ibps.in/rcflocedec26/",
+   "source_id": "ibps",
+   "source_name": "IBPS — Banking Personnel Selection",
+   "published": null,
+   "deadline": null,
+   "first_seen": "2026-12-23T11:49:59+05:30",
+   "last_seen": "2026-12-23T11:49:59+05:30",
+   "tags": []
+  },
+  {
+   "id": "ibps|https://ibpsreg.ibps.in/nabrdamdec26|nabard recruitment to the post of assistant manager registration from 23-dec-26",
+   "title": "NABARD Recruitment to the post of Assistant Manager Registration From 23-Dec-26",
+   "org": "IBPS — Banking Personnel Selection",
+   "level": "central",
+   "district": null,
+   "url": "https://ibpsreg.ibps.in/nabrdamdec26/",
+   "source_id": "ibps",
+   "source_name": "IBPS — Banking Personnel Selection",
+   "published": null,
+   "deadline": null,
+   "first_seen": "2026-12-23T11:49:59+05:30",
+   "last_seen": "2026-12-23T11:49:59+05:30",
+   "tags": []
+  },
+  {
+   "id": "ibps|https://ibpsreg.ibps.in/ippblmay26|ippbl recruitment of junior associate (no scale) and assistant manager (scale-i) registration from 21-dec-26",
+   "title": "IPPBL Recruitment of Junior Associate (No Scale) and Assistant Manager (Scale-I) Registration From 21-Dec-26",
+   "org": "IBPS — Banking Personnel Selection",
+   "level": "central",
+   "district": null,
+   "url": "https://ibpsreg.ibps.in/ippblmay26/",
+   "source_id": "ibps",
+   "source_name": "IBPS — Banking Personnel Selection",
+   "published": null,
+   "deadline": null,
+   "first_seen": "2026-12-23T11:49:59+05:30",
+   "last_seen": "2026-12-23T11:49:59+05:30",
+   "tags": []
+  },
+  {
+   "id": "ibps|https://ibpsreg.ibps.in/rcflvapdec26|rcf recruitment of various posts registration from 19-dec-26",
+   "title": "RCF Recruitment of Various Posts Registration From 19-Dec-26",
+   "org": "IBPS — Banking Personnel Selection",
+   "level": "central",
+   "district": null,
+   "url": "https://ibpsreg.ibps.in/rcflvapdec26/",
+   "source_id": "ibps",
+   "source_name": "IBPS — Banking Personnel Selection",
+   "published": null,
+   "deadline": null,
+   "first_seen": "2026-12-23T11:49:59+05:30",
+   "last_seen": "2026-12-23T11:49:59+05:30",
+   "tags": []
+  },
+  {
+   "id": "ibps|https://ibpsreg.ibps.in/bomgeooct26|bom recruitment of generalist officers in scale ii registration from 16-dec-26",
+   "title": "BOM Recruitment of Generalist Officers in Scale II Registration From 16-Dec-26",
+   "org": "IBPS — Banking Personnel Selection",
+   "level": "central",
+   "district": null,
+   "url": "https://ibpsreg.ibps.in/bomgeooct26/",
+   "source_id": "ibps",
+   "source_name": "IBPS — Banking Personnel Selection",
+   "published": null,
+   "deadline": null,
+   "first_seen": "2026-12-23T11:49:59+05:30",
+   "last_seen": "2026-12-23T11:49:59+05:30",
    "tags": []
   }
  ]
