@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T00:23:12+05:30",
+ "updated": "2026-12-26T11:50:23+05:30",
  "job_count": 49,
  "sources": [
   {
@@ -322,7 +322,7 @@
    "published": null,
    "deadline": null,
    "first_seen": "2026-11-13T01:40:59+05:30",
-   "last_seen": "2026-12-26T00:23:12+05:30",
+   "last_seen": "2026-12-26T11:50:23+05:30",
    "tags": []
   },
   {
@@ -337,7 +337,7 @@
    "published": null,
    "deadline": null,
    "first_seen": "2026-11-13T01:40:59+05:30",
-   "last_seen": "2026-12-26T00:23:12+05:30",
+   "last_seen": "2026-12-26T11:50:23+05:30",
    "tags": []
   },
   {
@@ -742,7 +742,7 @@
    "published": null,
    "deadline": null,
    "first_seen": "2026-12-03T13:26:18+05:30",
-   "last_seen": "2026-12-26T00:23:12+05:30",
+   "last_seen": "2026-12-26T11:50:23+05:30",
    "tags": []
   },
   {
@@ -806,27 +806,27 @@
    "tags": []
   },
   {
-   "id": "ibps|https://ibpsreg.ibps.in/ippbcsenov26|ippb recruitment of cyber security experts registration from 05-dec-2026",
-   "title": "IPPB Recruitment of Cyber Security Experts Registration From 05-Dec-2026",
-   "org": "IBPS — Banking Personnel Selection",
-   "level": "central",
-   "district": null,
-   "url": "https://ibpsreg.ibps.in/ippbcsenov26/",
-   "source_id": "ibps",
-   "source_name": "IBPS — Banking Personnel Selection",
-   "published": null,
-   "deadline": null,
-   "first_seen": "2026-12-09T00:22:32+05:30",
-   "last_seen": "2026-12-26T00:23:12+05:30",
-   "tags": []
-  },
-  {
    "id": "ibps|https://ibpsreg.ibps.in/dpaaaesep26|dpa recruitment of aee and atm registration from 05-dec-2026",
    "title": "DPA Recruitment of AEE and ATM Registration From 05-Dec-2026",
    "org": "IBPS — Banking Personnel Selection",
    "level": "central",
    "district": null,
    "url": "https://ibpsreg.ibps.in/dpaaaesep26/",
+   "source_id": "ibps",
+   "source_name": "IBPS — Banking Personnel Selection",
+   "published": null,
+   "deadline": null,
+   "first_seen": "2026-12-09T00:22:32+05:30",
+   "last_seen": "2026-12-26T11:50:23+05:30",
+   "tags": []
+  },
+  {
+   "id": "ibps|https://ibpsreg.ibps.in/ippbcsenov26|ippb recruitment of cyber security experts registration from 05-dec-2026",
+   "title": "IPPB Recruitment of Cyber Security Experts Registration From 05-Dec-2026",
+   "org": "IBPS — Banking Personnel Selection",
+   "level": "central",
+   "district": null,
+   "url": "https://ibpsreg.ibps.in/ippbcsenov26/",
    "source_id": "ibps",
    "source_name": "IBPS — Banking Personnel Selection",
    "published": null,
@@ -892,7 +892,7 @@
    "published": null,
    "deadline": null,
    "first_seen": "2026-12-17T19:04:04+05:30",
-   "last_seen": "2026-12-26T00:23:12+05:30",
+   "last_seen": "2026-12-26T11:50:23+05:30",
    "tags": []
   },
   {
@@ -907,7 +907,7 @@
    "published": null,
    "deadline": null,
    "first_seen": "2026-12-17T19:04:04+05:30",
-   "last_seen": "2026-12-26T00:23:12+05:30",
+   "last_seen": "2026-12-26T11:50:23+05:30",
    "tags": []
   },
   {
@@ -937,7 +937,7 @@
    "published": null,
    "deadline": null,
    "first_seen": "2026-12-23T11:49:59+05:30",
-   "last_seen": "2026-12-26T00:23:12+05:30",
+   "last_seen": "2026-12-26T11:50:23+05:30",
    "tags": []
   },
   {
@@ -952,7 +952,7 @@
    "published": null,
    "deadline": null,
    "first_seen": "2026-12-23T11:49:59+05:30",
-   "last_seen": "2026-12-26T00:23:12+05:30",
+   "last_seen": "2026-12-26T11:50:23+05:30",
    "tags": []
   },
   {
@@ -967,7 +967,7 @@
    "published": null,
    "deadline": null,
    "first_seen": "2026-12-23T11:49:59+05:30",
-   "last_seen": "2026-12-26T00:23:12+05:30",
+   "last_seen": "2026-12-26T11:50:23+05:30",
    "tags": []
   },
   {
@@ -982,7 +982,7 @@
    "published": null,
    "deadline": null,
    "first_seen": "2026-12-23T11:49:59+05:30",
-   "last_seen": "2026-12-26T00:23:12+05:30",
+   "last_seen": "2026-12-26T11:50:23+05:30",
    "tags": []
   },
   {
@@ -997,7 +997,7 @@
    "published": null,
    "deadline": null,
    "first_seen": "2026-12-23T11:49:59+05:30",
-   "last_seen": "2026-12-26T00:23:12+05:30",
+   "last_seen": "2026-12-26T11:50:23+05:30",
    "tags": []
   },
   {
@@ -1012,7 +1012,7 @@
    "published": "2026-12-23",
    "deadline": null,
    "first_seen": "2026-12-23T19:37:25+05:30",
-   "last_seen": "2026-12-24T11:59:08+05:30",
+   "last_seen": "2026-12-26T11:50:23+05:30",
    "tags": []
   },
   {
@@ -1027,7 +1027,7 @@
    "published": null,
    "deadline": null,
    "first_seen": "2026-12-25T04:37:17+05:30",
-   "last_seen": "2026-12-26T00:23:12+05:30",
+   "last_seen": "2026-12-26T11:50:23+05:30",
    "tags": []
   },
   {
@@ -1042,7 +1042,7 @@
    "published": null,
    "deadline": null,
    "first_seen": "2026-12-25T04:37:17+05:30",
-   "last_seen": "2026-12-26T00:23:12+05:30",
+   "last_seen": "2026-12-26T11:50:23+05:30",
    "tags": []
   }
  ]
