@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-30T12:25:22+05:30",
- "job_count": 49,
+ "updated": "2026-12-31T05:08:34+05:30",
+ "job_count": 46,
  "sources": [
   {
    "id": "dist-srikakulam",
@@ -305,11 +305,26 @@
    "level": "central",
    "url": "https://www.ibps.in/",
    "status": "ok",
-   "count": 14,
+   "count": 13,
    "note": ""
   }
  ],
  "jobs": [
+  {
+   "id": "ibps|https://www.ibps.in/wp-content/uploads/Detailed-Notification_CRP-PO-XVI_Final_V1_30.06.2026.pdf|notification for common recruitment process for crp- po/mts-xvi",
+   "title": "Notification for Common Recruitment Process for CRP- PO/MTs-XVI",
+   "org": "IBPS — Banking Personnel Selection",
+   "level": "central",
+   "district": null,
+   "url": "https://www.ibps.in/wp-content/uploads/Detailed-Notification_CRP-PO-XVI_Final_V1_30.06.2026.pdf",
+   "source_id": "ibps",
+   "source_name": "IBPS — Banking Personnel Selection",
+   "published": "2026-07-01",
+   "deadline": null,
+   "first_seen": "2026-11-13T01:40:59+05:30",
+   "last_seen": "2026-12-31T05:08:34+05:30",
+   "tags": []
+  },
   {
    "id": "ibps|https://www.ibps.in/index.php/recruitment|recruitment exams",
    "title": "RECRUITMENT EXAMS",
@@ -322,7 +337,7 @@
    "published": null,
    "deadline": null,
    "first_seen": "2026-11-13T01:40:59+05:30",
-   "last_seen": "2026-12-30T12:25:22+05:30",
+   "last_seen": "2026-12-31T05:08:34+05:30",
    "tags": []
   },
   {
@@ -337,7 +352,7 @@
    "published": null,
    "deadline": null,
    "first_seen": "2026-11-13T01:40:59+05:30",
-   "last_seen": "2026-12-30T12:25:22+05:30",
+   "last_seen": "2026-12-31T05:08:34+05:30",
    "tags": []
   },
   {
@@ -353,21 +368,6 @@
    "deadline": null,
    "first_seen": "2026-11-13T01:40:59+05:30",
    "last_seen": "2026-12-11T20:58:20+05:30",
-   "tags": []
-  },
-  {
-   "id": "ibps|https://www.ibps.in/wp-content/uploads/Detailed-Notification_CRP-PO-XVI_Final_V1_30.06.2026.pdf|notification for common recruitment process for crp- po/mts-xvi",
-   "title": "Notification for Common Recruitment Process for CRP- PO/MTs-XVI",
-   "org": "IBPS — Banking Personnel Selection",
-   "level": "central",
-   "district": null,
-   "url": "https://www.ibps.in/wp-content/uploads/Detailed-Notification_CRP-PO-XVI_Final_V1_30.06.2026.pdf",
-   "source_id": "ibps",
-   "source_name": "IBPS — Banking Personnel Selection",
-   "published": "2026-07-01",
-   "deadline": null,
-   "first_seen": "2026-11-13T01:40:59+05:30",
-   "last_seen": "2026-12-02T08:42:20+05:30",
    "tags": []
   },
   {
@@ -413,51 +413,6 @@
    "deadline": null,
    "first_seen": "2026-11-13T01:40:59+05:30",
    "last_seen": "2026-11-26T14:10:03+05:30",
-   "tags": []
-  },
-  {
-   "id": "ibps|https://ibpsreg.ibps.in/rsblrsep26|rsbl recruitment of clerk (junior officer), assistant branch manager & assistant manager-it registration from 30-oct-202",
-   "title": "RSBL Recruitment of Clerk (Junior Officer), Assistant Branch Manager & Assistant Manager-IT Registration From 30-Oct-2026",
-   "org": "IBPS — Banking Personnel Selection",
-   "level": "central",
-   "district": null,
-   "url": "https://ibpsreg.ibps.in/rsblrsep26/",
-   "source_id": "ibps",
-   "source_name": "IBPS — Banking Personnel Selection",
-   "published": null,
-   "deadline": null,
-   "first_seen": "2026-11-13T01:40:59+05:30",
-   "last_seen": "2026-11-15T12:22:14+05:30",
-   "tags": []
-  },
-  {
-   "id": "ibps|https://ibpsreg.ibps.in/cwcaug26|cwc recruitment of various posts registration from 17-oct-2026",
-   "title": "CWC Recruitment of Various Posts Registration From 17-Oct-2026",
-   "org": "IBPS — Banking Personnel Selection",
-   "level": "central",
-   "district": null,
-   "url": "https://ibpsreg.ibps.in/cwcaug26/",
-   "source_id": "ibps",
-   "source_name": "IBPS — Banking Personnel Selection",
-   "published": null,
-   "deadline": null,
-   "first_seen": "2026-11-13T01:40:59+05:30",
-   "last_seen": "2026-11-15T12:22:14+05:30",
-   "tags": []
-  },
-  {
-   "id": "ibps|https://ibpsreg.ibps.in/nitrjul26|nit recruitment of non-faculty position registration from 01-oct-2026",
-   "title": "NIT Recruitment of Non-Faculty Position Registration From 01-Oct-2026",
-   "org": "IBPS — Banking Personnel Selection",
-   "level": "central",
-   "district": null,
-   "url": "https://ibpsreg.ibps.in/nitrjul26/",
-   "source_id": "ibps",
-   "source_name": "IBPS — Banking Personnel Selection",
-   "published": null,
-   "deadline": null,
-   "first_seen": "2026-11-13T01:40:59+05:30",
-   "last_seen": "2026-11-15T12:22:14+05:30",
    "tags": []
   },
   {
@@ -817,7 +772,7 @@
    "published": null,
    "deadline": null,
    "first_seen": "2026-12-09T00:22:32+05:30",
-   "last_seen": "2026-12-30T12:25:22+05:30",
+   "last_seen": "2026-12-31T05:08:34+05:30",
    "tags": []
   },
   {
@@ -892,7 +847,7 @@
    "published": null,
    "deadline": null,
    "first_seen": "2026-12-17T19:04:04+05:30",
-   "last_seen": "2026-12-30T12:25:22+05:30",
+   "last_seen": "2026-12-31T05:08:34+05:30",
    "tags": []
   },
   {
@@ -907,7 +862,7 @@
    "published": null,
    "deadline": null,
    "first_seen": "2026-12-17T19:04:04+05:30",
-   "last_seen": "2026-12-30T12:25:22+05:30",
+   "last_seen": "2026-12-31T05:08:34+05:30",
    "tags": []
   },
   {
@@ -937,7 +892,7 @@
    "published": null,
    "deadline": null,
    "first_seen": "2026-12-23T11:49:59+05:30",
-   "last_seen": "2026-12-30T12:25:22+05:30",
+   "last_seen": "2026-12-31T05:08:34+05:30",
    "tags": []
   },
   {
@@ -952,7 +907,7 @@
    "published": null,
    "deadline": null,
    "first_seen": "2026-12-23T11:49:59+05:30",
-   "last_seen": "2026-12-30T12:25:22+05:30",
+   "last_seen": "2026-12-31T05:08:34+05:30",
    "tags": []
   },
   {
@@ -967,7 +922,7 @@
    "published": null,
    "deadline": null,
    "first_seen": "2026-12-23T11:49:59+05:30",
-   "last_seen": "2026-12-30T12:25:22+05:30",
+   "last_seen": "2026-12-31T05:08:34+05:30",
    "tags": []
   },
   {
@@ -982,7 +937,7 @@
    "published": null,
    "deadline": null,
    "first_seen": "2026-12-23T11:49:59+05:30",
-   "last_seen": "2026-12-30T12:25:22+05:30",
+   "last_seen": "2026-12-31T05:08:34+05:30",
    "tags": []
   },
   {
@@ -997,7 +952,7 @@
    "published": null,
    "deadline": null,
    "first_seen": "2026-12-23T11:49:59+05:30",
-   "last_seen": "2026-12-30T12:25:22+05:30",
+   "last_seen": "2026-12-31T05:08:34+05:30",
    "tags": []
   },
   {
@@ -1027,7 +982,7 @@
    "published": null,
    "deadline": null,
    "first_seen": "2026-12-25T04:37:17+05:30",
-   "last_seen": "2026-12-30T12:25:22+05:30",
+   "last_seen": "2026-12-31T05:08:34+05:30",
    "tags": []
   },
   {
@@ -1042,7 +997,7 @@
    "published": null,
    "deadline": null,
    "first_seen": "2026-12-25T04:37:17+05:30",
-   "last_seen": "2026-12-30T12:25:22+05:30",
+   "last_seen": "2026-12-31T05:08:34+05:30",
    "tags": []
   }
  ]
