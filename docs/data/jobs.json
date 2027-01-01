@@ -1,6 +1,6 @@
 {
- "updated": "2027-01-01T01:31:12+05:30",
- "job_count": 50,
+ "updated": "2027-01-01T12:51:58+05:30",
+ "job_count": 53,
  "sources": [
   {
    "id": "dist-srikakulam",
@@ -305,26 +305,11 @@
    "level": "central",
    "url": "https://www.ibps.in/",
    "status": "ok",
-   "count": 16,
+   "count": 17,
    "note": ""
   }
  ],
  "jobs": [
-  {
-   "id": "ibps|https://www.ibps.in/wp-content/uploads/Detailed-Notification_CRP-PO-XVI_Final_V1_30.06.2026.pdf|notification for common recruitment process for crp- po/mts-xvi",
-   "title": "Notification for Common Recruitment Process for CRP- PO/MTs-XVI",
-   "org": "IBPS — Banking Personnel Selection",
-   "level": "central",
-   "district": null,
-   "url": "https://www.ibps.in/wp-content/uploads/Detailed-Notification_CRP-PO-XVI_Final_V1_30.06.2026.pdf",
-   "source_id": "ibps",
-   "source_name": "IBPS — Banking Personnel Selection",
-   "published": "2026-07-01",
-   "deadline": null,
-   "first_seen": "2026-11-13T01:40:59+05:30",
-   "last_seen": "2027-01-01T01:31:12+05:30",
-   "tags": []
-  },
   {
    "id": "ibps|https://www.ibps.in/index.php/recruitment|recruitment exams",
    "title": "RECRUITMENT EXAMS",
@@ -337,7 +322,7 @@
    "published": null,
    "deadline": null,
    "first_seen": "2026-11-13T01:40:59+05:30",
-   "last_seen": "2027-01-01T01:31:12+05:30",
+   "last_seen": "2027-01-01T12:51:58+05:30",
    "tags": []
   },
   {
@@ -350,6 +335,21 @@
    "source_id": "ibps",
    "source_name": "IBPS — Banking Personnel Selection",
    "published": null,
+   "deadline": null,
+   "first_seen": "2026-11-13T01:40:59+05:30",
+   "last_seen": "2027-01-01T12:51:58+05:30",
+   "tags": []
+  },
+  {
+   "id": "ibps|https://www.ibps.in/wp-content/uploads/Detailed-Notification_CRP-PO-XVI_Final_V1_30.06.2026.pdf|notification for common recruitment process for crp- po/mts-xvi",
+   "title": "Notification for Common Recruitment Process for CRP- PO/MTs-XVI",
+   "org": "IBPS — Banking Personnel Selection",
+   "level": "central",
+   "district": null,
+   "url": "https://www.ibps.in/wp-content/uploads/Detailed-Notification_CRP-PO-XVI_Final_V1_30.06.2026.pdf",
+   "source_id": "ibps",
+   "source_name": "IBPS — Banking Personnel Selection",
+   "published": "2026-07-01",
    "deadline": null,
    "first_seen": "2026-11-13T01:40:59+05:30",
    "last_seen": "2027-01-01T01:31:12+05:30",
@@ -772,7 +772,7 @@
    "published": null,
    "deadline": null,
    "first_seen": "2026-12-09T00:22:32+05:30",
-   "last_seen": "2027-01-01T01:31:12+05:30",
+   "last_seen": "2027-01-01T12:51:58+05:30",
    "tags": []
   },
   {
@@ -847,7 +847,7 @@
    "published": null,
    "deadline": null,
    "first_seen": "2026-12-17T19:04:04+05:30",
-   "last_seen": "2027-01-01T01:31:12+05:30",
+   "last_seen": "2027-01-01T12:51:58+05:30",
    "tags": []
   },
   {
@@ -892,7 +892,7 @@
    "published": null,
    "deadline": null,
    "first_seen": "2026-12-23T11:49:59+05:30",
-   "last_seen": "2027-01-01T01:31:12+05:30",
+   "last_seen": "2027-01-01T12:51:58+05:30",
    "tags": []
   },
   {
@@ -907,7 +907,7 @@
    "published": null,
    "deadline": null,
    "first_seen": "2026-12-23T11:49:59+05:30",
-   "last_seen": "2027-01-01T01:31:12+05:30",
+   "last_seen": "2027-01-01T12:51:58+05:30",
    "tags": []
   },
   {
@@ -922,7 +922,7 @@
    "published": null,
    "deadline": null,
    "first_seen": "2026-12-23T11:49:59+05:30",
-   "last_seen": "2027-01-01T01:31:12+05:30",
+   "last_seen": "2027-01-01T12:51:58+05:30",
    "tags": []
   },
   {
@@ -937,7 +937,7 @@
    "published": null,
    "deadline": null,
    "first_seen": "2026-12-23T11:49:59+05:30",
-   "last_seen": "2027-01-01T01:31:12+05:30",
+   "last_seen": "2027-01-01T12:51:58+05:30",
    "tags": []
   },
   {
@@ -982,7 +982,7 @@
    "published": null,
    "deadline": null,
    "first_seen": "2026-12-25T04:37:17+05:30",
-   "last_seen": "2027-01-01T01:31:12+05:30",
+   "last_seen": "2027-01-01T12:51:58+05:30",
    "tags": []
   },
   {
@@ -997,7 +997,7 @@
    "published": null,
    "deadline": null,
    "first_seen": "2026-12-25T04:37:17+05:30",
-   "last_seen": "2027-01-01T01:31:12+05:30",
+   "last_seen": "2027-01-01T12:51:58+05:30",
    "tags": []
   },
   {
@@ -1012,7 +1012,7 @@
    "published": null,
    "deadline": null,
    "first_seen": "2026-12-31T12:27:36+05:30",
-   "last_seen": "2027-01-01T01:31:12+05:30",
+   "last_seen": "2027-01-01T12:51:58+05:30",
    "tags": []
   },
   {
@@ -1027,7 +1027,7 @@
    "published": null,
    "deadline": null,
    "first_seen": "2026-12-31T12:27:36+05:30",
-   "last_seen": "2027-01-01T01:31:12+05:30",
+   "last_seen": "2027-01-01T12:51:58+05:30",
    "tags": []
   },
   {
@@ -1042,7 +1042,7 @@
    "published": null,
    "deadline": null,
    "first_seen": "2026-12-31T12:27:36+05:30",
-   "last_seen": "2027-01-01T01:31:12+05:30",
+   "last_seen": "2027-01-01T12:51:58+05:30",
    "tags": []
   },
   {
@@ -1057,7 +1057,52 @@
    "published": null,
    "deadline": null,
    "first_seen": "2026-12-31T12:27:36+05:30",
-   "last_seen": "2027-01-01T01:31:12+05:30",
+   "last_seen": "2027-01-01T12:51:58+05:30",
+   "tags": []
+  },
+  {
+   "id": "ibps|https://www.ibps.in/wp-content/uploads/1.ADVERTISEMENT_FOR_PROFESSOR_AND_DM-AI_APPLICATION_DEVELOPER.pdf|advertisement for direct recruitment of professor & deputy manager - ai application developer on regular basis in ibps",
+   "title": "Advertisement for Direct Recruitment of Professor & Deputy Manager - AI Application Developer on Regular Basis in IBPS",
+   "org": "IBPS — Banking Personnel Selection",
+   "level": "central",
+   "district": null,
+   "url": "https://www.ibps.in/wp-content/uploads/1.ADVERTISEMENT_FOR_PROFESSOR_AND_DM-AI_APPLICATION_DEVELOPER.pdf",
+   "source_id": "ibps",
+   "source_name": "IBPS — Banking Personnel Selection",
+   "published": "2027-01-01",
+   "deadline": null,
+   "first_seen": "2027-01-01T12:51:58+05:30",
+   "last_seen": "2027-01-01T12:51:58+05:30",
+   "tags": []
+  },
+  {
+   "id": "ibps|https://www.ibps.in/wp-content/uploads/ADVERTISEMENT_FOR_EXEC_SECT__CH_HINDI_OFFICER_ON_CONTRACT_2.pdf|advertisement for appointment of executive secretary to director & chief hindi officer on fixed-term full-time contract ",
+   "title": "Advertisement for appointment of Executive Secretary to Director & Chief Hindi Officer on Fixed-term Full-time Contract basis",
+   "org": "IBPS — Banking Personnel Selection",
+   "level": "central",
+   "district": null,
+   "url": "https://www.ibps.in/wp-content/uploads/ADVERTISEMENT_FOR_EXEC_SECT__CH_HINDI_OFFICER_ON_CONTRACT_2.pdf",
+   "source_id": "ibps",
+   "source_name": "IBPS — Banking Personnel Selection",
+   "published": "2027-01-01",
+   "deadline": null,
+   "first_seen": "2027-01-01T12:51:58+05:30",
+   "last_seen": "2027-01-01T12:51:58+05:30",
+   "tags": []
+  },
+  {
+   "id": "ibps|https://ibpsreg.ibps.in/ibpsvapdec26|apply online for various posts in ibps",
+   "title": "Apply Online for Various Posts in IBPS",
+   "org": "IBPS — Banking Personnel Selection",
+   "level": "central",
+   "district": null,
+   "url": "https://ibpsreg.ibps.in/ibpsvapdec26/",
+   "source_id": "ibps",
+   "source_name": "IBPS — Banking Personnel Selection",
+   "published": "2027-01-01",
+   "deadline": null,
+   "first_seen": "2027-01-01T12:51:58+05:30",
+   "last_seen": "2027-01-01T12:51:58+05:30",
    "tags": []
   }
  ]
